@@ -1,9 +1,14 @@
+## Исходный код программы
+
+```python
 import numpy as np
 
 # ============================================================
-# 1. Метод Гаусса
+# Вспомогательные функции
 # ============================================================
+
 def gauss(A, b, pivot=True, eps=1e-12, show=True):
+    """Метод Гаусса с выводом шагов (если show=True)"""
     A = np.array(A, dtype=float)
     b = np.array(b, dtype=float)
     n = len(b)
@@ -54,6 +59,7 @@ def gauss(A, b, pivot=True, eps=1e-12, show=True):
 
 
 def info(A, b, name=""):
+    """Анализ матрицы: det, rank, cond, тип решения"""
     A = np.array(A, dtype=float)
     b = np.array(b, dtype=float)
     Ab = np.hstack([A, b.reshape(-1, 1)])
@@ -169,3 +175,4 @@ print("\nВывод:")
 print("  det(A)=0       -> матрица вырождена, решения либо нет, либо много")
 print("  det(A)≈0       -> решение есть, но очень чувствительно к b")
 print("  cond(A)≈4e6    -> теряется ~6-7 значащих цифр")
+```
