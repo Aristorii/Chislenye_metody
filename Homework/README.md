@@ -6,14 +6,14 @@
 
 | Папка | Тема / Задание | Статус | Ссылка |
 | :--- | :--- | :---: | :---: |
-| `hw_01` | Первое домашнее задание (вводное) | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_01) |
-| `hw_02` | Второе домашнее задание | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_02) |
+| `hw_01` | Домашняя работа №1 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_01) |
+| `hw_02` | Домашняя работа №2 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_02) |
 | `hw_03` | Домашняя работа №3 (код и вывод) | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_03) |
 | `hw_04` | Домашняя работа №4 (код и вывод) | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_04) |
-| `hw_06` | Домашняя работа №6 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_06) |
-| `hw_07` | Домашняя работа №7 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_07) |
-| `hw_08` | СЛАУ и метод Гаусса | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_08) |
-| `hw_09` | Домашняя работа №9 (скрипт на Python) | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_09) |
+| `hw_05` | Домашняя работа №5 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_06) |
+| `hw_06` | Домашняя работа №6 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_07) |
+| `hw_07` | Домашняя работа №7 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_08) |
+| `hw_08` | Домашняя работа №8 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_09) |
 
 Каждая папка с домашним заданием, как правило, содержит:
 - файл с кодом (`.py`), если задание предполагает программирование;
