@@ -14,6 +14,7 @@
 | `praktika_06` | Практическая работа №6 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Praktika/praktika_06) |
 | `praktika_07` | Практическая работа №7 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Praktika/praktika_07) |
 | `praktika_08` | Практическая работа №8 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Praktika/praktika_08) |
+| `praktika_09` | Практическая работа №9 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Praktika/praktika_09) |
 
 ## Что внутри
 
