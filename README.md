@@ -39,7 +39,7 @@
 | Раздел | Что внутри | Ссылка |
 | :--- | :--- | :---: |
 | **Домашние задания** | Папки с `hw_01` по `hw_08` (и далее) | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework) |
-| **Практика** | Работы `praktika_01` по `praktika_08` | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Praktika) |
+| **Практика** | Работы `praktika_01` по `praktika_09` | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Praktika) |
 | **Теория** | Лекции, конспекты и презентации | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Teoria) |
 
 ---
