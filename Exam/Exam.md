@@ -2,6 +2,8 @@
 
 ## СЛАУ и Метод Гаусса
 
+<img width="930" height="303" alt="image" src="https://github.com/user-attachments/assets/7056b255-95d6-4282-b794-79612eaaa877" />
+
 **Невязка r=b-Ax**
 
 ---
