@@ -27,7 +27,7 @@
 Внутри репозитория вы можете найти 3 основные папки (в ветке `main`):
 
 1. **Homework** — папки с домашними заданиями (`hw_01` — `hw_08` и далее)
-2. **Praktika** — папки с практическими работами (`praktika_01` — `praktika_08` и далее)
+2. **Praktika** — папки с практическими работами (`praktika_01` — `praktika_09` и далее)
 3. **Teoria** — лекционные материалы, презентации и конспекты в формате `.md`, `.pdf` и `.pptx`.
 
 В каждой папке, как правило, лежит файл `README.md` с отчетом (что было за задание / что было сделано) и сам файл с работой (скрипт `.py`, документ или изображение)
@@ -38,10 +38,10 @@
 
 | Раздел | Что внутри | Ссылка |
 | :--- | :--- | :---: |
-| **Домашние задания** | Папки с `hw_01` по `hw_08` (и далее) | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework) |
+| **Домашние задания** | Папки с `hw_01` по `hw_10` (и далее) | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework) |
 | **Практика** | Работы `praktika_01` по `praktika_09` | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Praktika) |
 | **Теория** | Лекции, конспекты и презентации | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Teoria) |
-
+| **Экзамен** | Экзамен, выполеный билет №4 | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Exam) |
 ---
 
 ### Теория и материалы
