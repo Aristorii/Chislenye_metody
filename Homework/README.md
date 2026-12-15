@@ -15,6 +15,7 @@
 | `hw_07` | Домашняя работа №7 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_08) |
 | `hw_08` | Домашняя работа №8 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_09) |
 | `hw_09` | Домашняя работа №9 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_09) |
+| `hw_09` | Домашняя работа №10 | ✅ Выполнено | [`Открыть`](https://github.com/Aristorii/Chislenye_metody/tree/main/Homework/hw_10) |
 
 Каждая папка с домашним заданием, как правило, содержит:
 - файл с кодом (`.py`), если задание предполагает программирование;
